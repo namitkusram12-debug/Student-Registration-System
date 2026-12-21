@@ -4,14 +4,9 @@
 <html xmlns="http://www.w3.org/1999/xhtml">
 <head runat="server">
     <title>Student Registration</title>
-    <style>
-    .u{
-        text-align :center,
-    }
-</style>
+
    
 </head>
-
 
 <body>
 
